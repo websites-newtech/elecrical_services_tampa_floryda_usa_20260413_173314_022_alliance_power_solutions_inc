@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alliance Power Solutions services — commercial electrical contracting, design & installation, emergency services, generator installations. Tampa Bay, FL.">
+  <title>Services | Alliance Power Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body x-data="{ mobileOpen: false }">
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" aria-label="Alliance Power Solutions — Home">
+        <span class="logo-mark">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <polygon points="18,2 8,18 16,18 14,30 24,14 16,14" fill="#F5C000" stroke="none"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-text--main">Alliance</span>
+          <span class="logo-text--sub">Power Solutions</span>
+        </span>
+      </a>
+      <nav class="navbar__nav" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__links" role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link nav-link--active" aria-current="page">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="careers.html" class="nav-link">Careers</a></li>
+          <li><a href="resources.html" class="nav-link">Resources</a></li>
+          <li><a href="contact.html" class="nav-link nav-link--cta">Get a Quote</a></li>
+        </ul>
+      </nav>
+      <button class="navbar__hamburger" @click="mobileOpen = !mobileOpen" :aria-expanded="mobileOpen.toString()" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" :class="{ 'mobile-menu--open': mobileOpen }" role="navigation" aria-label="Mobile navigation">
+      <ul class="mobile-menu__links" role="list">
+        <li><a href="index.html" class="mobile-link" @click="mobileOpen = false">Home</a></li>
+        <li><a href="services.html" class="mobile-link" @click="mobileOpen = false" aria-current="page">Services</a></li>
+        <li><a href="about.html" class="mobile-link" @click="mobileOpen = false">About</a></li>
+        <li><a href="projects.html" class="mobile-link" @click="mobileOpen = false">Projects</a></li>
+        <li><a href="careers.html" class="mobile-link" @click="mobileOpen = false">Careers</a></li>
+        <li><a href="resources.html" class="mobile-link" @click="mobileOpen = false">Resources</a></li>
+        <li><a href="contact.html" class="mobile-link mobile-link--cta" @click="mobileOpen = false">Get a Quote</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- PAGE HERO -->
+    <section class="page-hero" aria-label="Services page header">
+      <div class="page-hero__bg">
+        <img src="assets/images/hero_002.jpg" alt="Commercial electrical installation work" width="1905" height="400" loading="eager">
+        <div class="page-hero__overlay" aria-hidden="true"></div>
+      </div>
+      <div class="container page-hero__content">
+        <p class="page-hero__eyebrow" data-animate-hero="eyebrow">What We Do</p>
+        <h1 class="page-hero__title" data-animate-hero="headline">Our Services</h1>
+      </div>
+    </section>
+
+    <!-- SERVICES INTRO -->
+    <section class="section services-intro" aria-labelledby="services-intro-heading">
+      <div class="container services-intro__inner">
+        <div class="services-intro__text" data-animate>
+          <span class="section-eyebrow">Full-Spectrum Electrical</span>
+          <h2 id="services-intro-heading" class="section-title">From Blueprint to<br>Breaker Panel</h2>
+          <p>Alliance Power Solutions provides comprehensive commercial electrical services throughout the Tampa Bay area. Whether you need tenant improvements for an existing space, a full new construction electrical build, or a reliable partner for ongoing maintenance — we have the expertise and manpower to deliver.</p>
+        </div>
+        <div class="services-intro__image" data-animate>
+          <img src="assets/images/hero_003.jpg" alt="Electrical panel installation and maintenance" width="600" height="400" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE: COMMERCIAL -->
+    <section id="commercial" class="service-detail section section--alt" aria-labelledby="commercial-heading">
+      <div class="container service-detail__inner">
+        <div class="service-detail__image service-detail__image--left" data-animate>
+          <img src="assets/images/image_001.jpeg" alt="Commercial electrical contractor installing panels in a large building" width="580" height="420" loading="lazy">
+        </div>
+        <div class="service-detail__content" data-animate>
+          <span class="service-number" aria-hidden="true">01</span>
+          <span class="section-eyebrow">Core Service</span>
+          <h2 id="commercial-heading" class="section-title">Commercial Electrical Contracting</h2>
+          <p>From ground-up new construction to full tenant build-outs, our licensed commercial electricians handle projects of all sizes across the Tampa Bay area. We specialize in complex commercial environments where precision and code compliance are critical.</p>
+          <ul class="service-list" role="list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Tenant improvement &amp; build-outs
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              New construction electrical systems
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Generator &amp; uninterruptible power system (UPS) installation
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Specialty &amp; mission-critical system installations
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              High-rise and multi-tenant commercial buildings
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Industrial and warehouse facilities
+            </li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary">Request a Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE: DESIGN -->
+    <section id="design" class="service-detail section" aria-labelledby="design-heading">
+      <div class="container service-detail__inner service-detail__inner--reverse">
+        <div class="service-detail__content" data-animate>
+          <span class="service-number" aria-hidden="true">02</span>
+          <span class="section-eyebrow">Systems &amp; Technology</span>
+          <h2 id="design-heading" class="section-title">Electrical Systems:<br>Design &amp; Installation</h2>
+          <p>Modern commercial buildings require more than just power delivery — they need intelligent, integrated systems. Our teams design and install complete technology infrastructure to keep your facility connected, safe, and secure.</p>
+          <ul class="service-list" role="list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Fiber and network cabling infrastructure
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Fire alarms &amp; medical call systems
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Security cameras &amp; card-access panels
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Building automation controls
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Wireless, voice, data &amp; video installations
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Structured cabling systems
+            </li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary">Request a Quote</a>
+        </div>
+        <div class="service-detail__image service-detail__image--right" data-animate>
+          <img src="assets/images/image_002.jpg" alt="Network cabling and electrical systems installation" width="580" height="420" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE: EMERGENCY -->
+    <section id="emergency" class="service-detail section section--alt" aria-labelledby="emergency-heading">
+      <div class="container service-detail__inner">
+        <div class="service-detail__image service-detail__image--left" data-animate>
+          <img src="assets/images/image_003.jpg" alt="Emergency electrical maintenance team on-site" width="580" height="420" loading="lazy">
+        </div>
+        <div class="service-detail__content" data-animate>
+          <span class="service-number" aria-hidden="true">03</span>
+          <span class="section-eyebrow">Always On</span>
+          <h2 id="emergency-heading" class="section-title">Emergency &amp;<br>Maintenance Services</h2>
+          <p>Electrical emergencies and system failures don't wait for business hours. Alliance Power Solutions provides round-the-clock emergency response and comprehensive maintenance contracts for large commercial facilities throughout Tampa Bay.</p>
+          <ul class="service-list" role="list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              24/7 emergency monitoring and response
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Preventive maintenance contracts
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Large commercial facility coverage
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Rapid-response service dispatch
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Annual and multi-year service agreements
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Electrical systems inspections and audits
+            </li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary">Request a Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE: GENERATOR -->
+    <section id="generator" class="service-detail section" aria-labelledby="generator-heading">
+      <div class="container service-detail__inner service-detail__inner--reverse">
+        <div class="service-detail__content" data-animate>
+          <span class="service-number" aria-hidden="true">04</span>
+          <span class="section-eyebrow">Power Continuity</span>
+          <h2 id="generator-heading" class="section-title">Generator &amp;<br>UPS Systems</h2>
+          <p>Power outages can mean lost revenue, data corruption, and safety risks. Our team installs and maintains commercial generators and uninterruptible power supply (UPS) systems to keep your business running no matter what.</p>
+          <ul class="service-list" role="list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Commercial standby generator installation
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Uninterruptible power supply (UPS) systems
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Automatic transfer switch (ATS) installation
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Load bank testing and commissioning
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Generator maintenance programs
+            </li>
+          </ul>
+          <a href="contact.html" class="btn btn--primary">Request a Quote</a>
+        </div>
+        <div class="service-detail__image service-detail__image--right" data-animate>
+          <img src="assets/images/image_004.jpg" alt="Commercial generator installation" width="580" height="420" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner" aria-labelledby="services-cta-heading">
+      <div class="container cta-banner__inner" data-animate>
+        <div class="cta-banner__text">
+          <h2 class="cta-banner__title" id="services-cta-heading">Need a Commercial<br>Electrical Contractor?</h2>
+          <p class="cta-banner__body">Let's talk about your project. Free consultations available.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a href="contact.html" class="btn btn--yellow">Get a Free Quote</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo" aria-label="Alliance Power Solutions — Home">
+          <span class="logo-mark">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <polygon points="18,2 8,18 16,18 14,30 24,14 16,14" fill="#F5C000" stroke="none"/>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <span class="logo-text--main">Alliance</span>
+            <span class="logo-text--sub">Power Solutions</span>
+          </span>
+        </a>
+        <p class="footer__tagline">Powering Tampa Bay with Experience<br>and Excellence since 2005.</p>
+        <p class="footer__license">Florida License: EC13004583</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Services</h3>
+          <ul role="list">
+            <li><a href="services.html#commercial">Commercial Contracting</a></li>
+            <li><a href="services.html#design">Design &amp; Installation</a></li>
+            <li><a href="services.html#emergency">Emergency Services</a></li>
+            <li><a href="services.html#generator">Generator &amp; UPS</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Company</h3>
+          <ul role="list">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Contact</h3>
+          <ul role="list">
+            <li><a href="contact.html">Get a Quote</a></li>
+            <li><a href="mailto:hr@apsi.com">hr@apsi.com</a></li>
+            <li><a href="careers.html">Join Our Team</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span class="year-placeholder"></span> Alliance Power Solutions Inc. All rights reserved.</p>
+        <p>Tampa Bay, Florida · Commercial Electrical Contractor</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

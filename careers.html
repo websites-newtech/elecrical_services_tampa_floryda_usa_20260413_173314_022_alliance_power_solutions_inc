@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Careers at Alliance Power Solutions — join Tampa Bay's leading commercial electrical contractor. Open positions for electricians and helpers.">
+  <title>Careers | Alliance Power Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body x-data="{ mobileOpen: false, activeJob: null }">
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" aria-label="Alliance Power Solutions — Home">
+        <span class="logo-mark">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <polygon points="18,2 8,18 16,18 14,30 24,14 16,14" fill="#F5C000" stroke="none"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-text--main">Alliance</span>
+          <span class="logo-text--sub">Power Solutions</span>
+        </span>
+      </a>
+      <nav class="navbar__nav" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__links" role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="careers.html" class="nav-link nav-link--active" aria-current="page">Careers</a></li>
+          <li><a href="resources.html" class="nav-link">Resources</a></li>
+          <li><a href="contact.html" class="nav-link nav-link--cta">Get a Quote</a></li>
+        </ul>
+      </nav>
+      <button class="navbar__hamburger" @click="mobileOpen = !mobileOpen" :aria-expanded="mobileOpen.toString()" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" :class="{ 'mobile-menu--open': mobileOpen }" role="navigation" aria-label="Mobile navigation">
+      <ul class="mobile-menu__links" role="list">
+        <li><a href="index.html" class="mobile-link" @click="mobileOpen = false">Home</a></li>
+        <li><a href="services.html" class="mobile-link" @click="mobileOpen = false">Services</a></li>
+        <li><a href="about.html" class="mobile-link" @click="mobileOpen = false">About</a></li>
+        <li><a href="projects.html" class="mobile-link" @click="mobileOpen = false">Projects</a></li>
+        <li><a href="careers.html" class="mobile-link" @click="mobileOpen = false" aria-current="page">Careers</a></li>
+        <li><a href="resources.html" class="mobile-link" @click="mobileOpen = false">Resources</a></li>
+        <li><a href="contact.html" class="mobile-link mobile-link--cta" @click="mobileOpen = false">Get a Quote</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero" aria-label="Careers page header">
+      <div class="page-hero__bg">
+        <img src="assets/images/hero_001.jpeg" alt="Construction workers on a commercial electrical project" width="1905" height="400" loading="eager">
+        <div class="page-hero__overlay" aria-hidden="true"></div>
+      </div>
+      <div class="container page-hero__content">
+        <p class="page-hero__eyebrow" data-animate-hero="eyebrow">Join Our Team</p>
+        <h1 class="page-hero__title" data-animate-hero="headline">Careers at Alliance</h1>
+      </div>
+    </section>
+
+    <!-- CAREERS INTRO -->
+    <section class="section" aria-labelledby="careers-intro-heading">
+      <div class="container careers-intro">
+        <div class="careers-intro__text" data-animate>
+          <span class="section-eyebrow">Why Alliance</span>
+          <h2 id="careers-intro-heading" class="section-title">Built on People.<br>Powered by Team.</h2>
+          <p>We are a family-owned and operated company with respect for the past and passion for the future. With 100+ team members and growing, many of our people have been with us since our inception in 2005.</p>
+          <p>We are always looking for talented individuals with skill and a strong work ethic who enjoy an entrepreneurial environment to maintain our role as an industry leader. <strong>Integrity, Excellence, Teamwork, and Safety</strong> are what we live by. If you do the same, let's connect.</p>
+          <p>Alliance Power Solutions offers competitive wages, benefits, and ongoing IEC training to grow your career.</p>
+          <a href="mailto:hr@apsi.com?subject=Alliance%20-%20Application%20for%20Employment" class="btn btn--primary">Submit Your Resume</a>
+        </div>
+        <div class="careers-intro__perks" data-animate>
+          <div class="perk-item">
+            <div class="perk-item__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h3>Competitive Wages</h3>
+              <p>Industry-leading compensation packages that reward your skill and experience.</p>
+            </div>
+          </div>
+          <div class="perk-item">
+            <div class="perk-item__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h3>Benefits Package</h3>
+              <p>Comprehensive health, dental, and retirement benefits for you and your family.</p>
+            </div>
+          </div>
+          <div class="perk-item">
+            <div class="perk-item__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h3>IEC Training Program</h3>
+              <p>Ongoing employee development through the Independent Electrical Contractors Association.</p>
+            </div>
+          </div>
+          <div class="perk-item">
+            <div class="perk-item__icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <h3>Career Growth</h3>
+              <p>Clear paths from helper to journeyman to leadership — we promote from within.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OPEN POSITIONS -->
+    <section class="section section--alt" aria-labelledby="positions-heading">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <span class="section-eyebrow">Now Hiring</span>
+          <h2 id="positions-heading" class="section-title">Open Positions</h2>
+        </div>
+
+        <div class="jobs-list">
+
+          <article class="job-card" data-animate x-data="{ open: false }">
+            <button
+              class="job-card__header"
+              @click="open = !open"
+              :aria-expanded="open.toString()"
+              aria-controls="job-1-details"
+            >
+              <div class="job-card__info">
+                <h3 class="job-card__title">Commercial Electrician Helper</h3>
+                <div class="job-card__meta">
+                  <span class="job-tag">Full-Time</span>
+                  <span class="job-tag">Tampa Bay, FL</span>
+                  <span class="job-tag">Entry Level</span>
+                </div>
+              </div>
+              <span class="job-card__chevron" :class="{ 'rotated': open }" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M19 9l-7 7-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+            <div id="job-1-details" class="job-card__details" x-show="open" x-collapse>
+              <div class="job-card__body">
+                <p>Alliance Power Solutions, Inc. is Tampa Bay's leading commercial electrical contractor, specializing in tenant improvement and build-outs, specialty communications, safety and security systems, generator and uninterruptible power supply (UPS) installations, as well as new construction.</p>
+                <h4>Responsibilities</h4>
+                <ul role="list">
+                  <li>Assist journeyman and master electricians with commercial electrical installations</li>
+                  <li>Pull wire, install conduit, and assist with panel installations</li>
+                  <li>Maintain a safe and clean work environment</li>
+                  <li>Follow all safety protocols and NEC code requirements</li>
+                  <li>Complete tasks as directed by the lead electrician</li>
+                </ul>
+                <h4>Requirements</h4>
+                <ul role="list">
+                  <li>Experience in commercial electrical work field required</li>
+                  <li>Valid driver's license</li>
+                  <li>Ability to pass a background check and drug screening</li>
+                  <li>Strong work ethic and commitment to safety</li>
+                  <li>Willingness to participate in IEC training program</li>
+                </ul>
+                <a href="mailto:hr@apsi.com?subject=Alliance%20-%20Electrician%20Helper%20Application" class="btn btn--primary">Apply for This Position</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="job-card" data-animate x-data="{ open: false }">
+            <button
+              class="job-card__header"
+              @click="open = !open"
+              :aria-expanded="open.toString()"
+              aria-controls="job-2-details"
+            >
+              <div class="job-card__info">
+                <h3 class="job-card__title">Journeyman &amp; Commercial Electricians</h3>
+                <div class="job-card__meta">
+                  <span class="job-tag">Full-Time</span>
+                  <span class="job-tag">Tampa Bay, FL</span>
+                  <span class="job-tag">Experienced</span>
+                </div>
+              </div>
+              <span class="job-card__chevron" :class="{ 'rotated': open }" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M19 9l-7 7-7-7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </span>
+            </button>
+            <div id="job-2-details" class="job-card__details" x-show="open" x-collapse>
+              <div class="job-card__body">
+                <p>We are seeking experienced Journeyman Electricians and licensed Commercial Electricians to join our growing team. You will work on a variety of commercial projects across the Tampa Bay area.</p>
+                <h4>Responsibilities</h4>
+                <ul role="list">
+                  <li>Install, maintain, and repair electrical systems in commercial buildings</li>
+                  <li>Interpret electrical blueprints and technical diagrams</li>
+                  <li>Lead crews of electrician helpers on project sites</li>
+                  <li>Ensure all work meets NEC code and local ordinances</li>
+                  <li>Conduct electrical inspections and troubleshooting</li>
+                  <li>Participate in project planning and estimation</li>
+                </ul>
+                <h4>Requirements</h4>
+                <ul role="list">
+                  <li>Florida Journeyman or Contractor Electrician License required</li>
+                  <li>5+ years of commercial electrical experience</li>
+                  <li>Strong knowledge of NEC and local electrical codes</li>
+                  <li>Excellent troubleshooting and problem-solving skills</li>
+                  <li>Valid driver's license and reliable transportation</li>
+                </ul>
+                <h4>IEC Employee Development Training</h4>
+                <p>Alliance is a proud member of the Independent Electrical Contractors Association and offers ongoing IEC training to help our team members advance their skills and career growth.</p>
+                <a href="mailto:hr@apsi.com?subject=Alliance%20-%20Journeyman%20Electrician%20Application" class="btn btn--primary">Apply for This Position</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="careers-general" data-animate>
+          <p>Don't see a position that fits? We're always looking for talented people. Send your resume and we'll reach out when the right opportunity comes up.</p>
+          <a href="mailto:hr@apsi.com?subject=Alliance%20-%20General%20Resume%20Submission" class="btn btn--outline">Submit General Resume</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EEO STATEMENT -->
+    <section class="section eeo-section" aria-labelledby="eeo-heading">
+      <div class="container">
+        <div class="eeo-inner" data-animate>
+          <h2 id="eeo-heading" class="eeo-inner__title">Equal Opportunity Employer</h2>
+          <p>Alliance Power Solutions is an equal opportunity employer. All applications will be considered without regard to race, sex, religion, color, national origin, age, gender identity and/or expression, disability, or any other characteristic protected by applicable law.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo" aria-label="Alliance Power Solutions — Home">
+          <span class="logo-mark">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <polygon points="18,2 8,18 16,18 14,30 24,14 16,14" fill="#F5C000" stroke="none"/>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <span class="logo-text--main">Alliance</span>
+            <span class="logo-text--sub">Power Solutions</span>
+          </span>
+        </a>
+        <p class="footer__tagline">Powering Tampa Bay with Experience<br>and Excellence since 2005.</p>
+        <p class="footer__license">Florida License: EC13004583</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Services</h3>
+          <ul role="list">
+            <li><a href="services.html#commercial">Commercial Contracting</a></li>
+            <li><a href="services.html#design">Design &amp; Installation</a></li>
+            <li><a href="services.html#emergency">Emergency Services</a></li>
+            <li><a href="services.html#generator">Generator &amp; UPS</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Company</h3>
+          <ul role="list">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Contact</h3>
+          <ul role="list">
+            <li><a href="contact.html">Get a Quote</a></li>
+            <li><a href="mailto:hr@apsi.com">hr@apsi.com</a></li>
+            <li><a href="careers.html">Join Our Team</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span class="year-placeholder"></span> Alliance Power Solutions Inc. All rights reserved.</p>
+        <p>Tampa Bay, Florida · Commercial Electrical Contractor</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

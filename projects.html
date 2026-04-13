@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alliance Power Solutions project portfolio — commercial electrical projects across Tampa Bay, Florida.">
+  <title>Projects | Alliance Power Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body x-data="{ mobileOpen: false }">
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" aria-label="Alliance Power Solutions — Home">
+        <span class="logo-mark">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <polygon points="18,2 8,18 16,18 14,30 24,14 16,14" fill="#F5C000" stroke="none"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-text--main">Alliance</span>
+          <span class="logo-text--sub">Power Solutions</span>
+        </span>
+      </a>
+      <nav class="navbar__nav" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__links" role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link nav-link--active" aria-current="page">Projects</a></li>
+          <li><a href="careers.html" class="nav-link">Careers</a></li>
+          <li><a href="resources.html" class="nav-link">Resources</a></li>
+          <li><a href="contact.html" class="nav-link nav-link--cta">Get a Quote</a></li>
+        </ul>
+      </nav>
+      <button class="navbar__hamburger" @click="mobileOpen = !mobileOpen" :aria-expanded="mobileOpen.toString()" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" :class="{ 'mobile-menu--open': mobileOpen }" role="navigation" aria-label="Mobile navigation">
+      <ul class="mobile-menu__links" role="list">
+        <li><a href="index.html" class="mobile-link" @click="mobileOpen = false">Home</a></li>
+        <li><a href="services.html" class="mobile-link" @click="mobileOpen = false">Services</a></li>
+        <li><a href="about.html" class="mobile-link" @click="mobileOpen = false">About</a></li>
+        <li><a href="projects.html" class="mobile-link" @click="mobileOpen = false" aria-current="page">Projects</a></li>
+        <li><a href="careers.html" class="mobile-link" @click="mobileOpen = false">Careers</a></li>
+        <li><a href="resources.html" class="mobile-link" @click="mobileOpen = false">Resources</a></li>
+        <li><a href="contact.html" class="mobile-link mobile-link--cta" @click="mobileOpen = false">Get a Quote</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero" aria-label="Projects page header">
+      <div class="page-hero__bg">
+        <img src="assets/images/hero_003.jpg" alt="Completed commercial electrical project" width="1905" height="400" loading="eager">
+        <div class="page-hero__overlay" aria-hidden="true"></div>
+      </div>
+      <div class="container page-hero__content">
+        <p class="page-hero__eyebrow" data-animate-hero="eyebrow">Our Work</p>
+        <h1 class="page-hero__title" data-animate-hero="headline">Projects</h1>
+      </div>
+    </section>
+
+    <!-- PROJECTS INTRO -->
+    <section class="section" aria-labelledby="projects-intro-heading">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <span class="section-eyebrow">5,000+ Projects &amp; Counting</span>
+          <h2 id="projects-intro-heading" class="section-title">Commercial Excellence<br>Across Tampa Bay</h2>
+          <p class="section-subtitle">From tenant improvement build-outs to large-scale new construction, our portfolio spans the full range of commercial electrical work. Below is a sample of recent projects.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS GRID -->
+    <section class="section section--alt projects-grid-section" aria-label="Project portfolio">
+      <div class="container">
+        <div class="projects-grid">
+
+          <article class="project-card" data-animate>
+            <div class="project-card__image">
+              <img src="assets/images/image_001.jpeg" alt="Commercial office building tenant improvement electrical project" width="480" height="320" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true"></div>
+              <span class="project-card__tag">Tenant Improvement</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Office Park Tenant Build-Out</h3>
+              <p class="project-card__desc">Complete electrical systems installation for a multi-suite commercial office park. Included lighting, data cabling, fire alarm integration, and panel upgrades.</p>
+              <span class="project-card__location">Tampa Bay, FL</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate>
+            <div class="project-card__image">
+              <img src="assets/images/image_002.jpg" alt="New construction commercial building electrical installation" width="480" height="320" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true"></div>
+              <span class="project-card__tag">New Construction</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Medical Facility New Construction</h3>
+              <p class="project-card__desc">Ground-up electrical installation for a new medical office facility, including medical call systems, emergency power, and specialty lighting systems.</p>
+              <span class="project-card__location">Tampa Bay, FL</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate>
+            <div class="project-card__image">
+              <img src="assets/images/image_003.jpg" alt="Generator and UPS installation for commercial facility" width="480" height="320" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true"></div>
+              <span class="project-card__tag">Generator &amp; UPS</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Data Center Power Systems</h3>
+              <p class="project-card__desc">Mission-critical generator and UPS installation for a commercial data center, ensuring 100% uptime with automatic transfer switching and load bank testing.</p>
+              <span class="project-card__location">Tampa Bay, FL</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate>
+            <div class="project-card__image">
+              <img src="assets/images/image_004.jpg" alt="Security camera and access control systems installation" width="480" height="320" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true"></div>
+              <span class="project-card__tag">Security Systems</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Corporate Campus Security Integration</h3>
+              <p class="project-card__desc">Full security camera network, card-access panels, and building control integration for a multi-building corporate campus.</p>
+              <span class="project-card__location">Tampa Bay, FL</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate>
+            <div class="project-card__image">
+              <img src="assets/images/image_005.jpg" alt="Retail commercial electrical build-out" width="480" height="320" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true"></div>
+              <span class="project-card__tag">Retail Build-Out</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Retail Center Electrical Upgrade</h3>
+              <p class="project-card__desc">Complete electrical renovation and upgrade for a multi-tenant retail center, including energy-efficient LED lighting conversion and panel replacement.</p>
+              <span class="project-card__location">Tampa Bay, FL</span>
+            </div>
+          </article>
+
+          <article class="project-card" data-animate>
+            <div class="project-card__image">
+              <img src="assets/images/hero_002.jpg" alt="Large commercial warehouse electrical installation" width="480" height="320" loading="lazy">
+              <div class="project-card__overlay" aria-hidden="true"></div>
+              <span class="project-card__tag">Industrial</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Industrial Warehouse Electrical</h3>
+              <p class="project-card__desc">High-capacity electrical infrastructure for a large warehouse facility, including 3-phase power distribution, industrial lighting, and fire suppression integration.</p>
+              <span class="project-card__location">Tampa Bay, FL</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner" aria-labelledby="projects-cta-heading">
+      <div class="container cta-banner__inner" data-animate>
+        <div class="cta-banner__text">
+          <h2 class="cta-banner__title" id="projects-cta-heading">Have a Project<br>in Mind?</h2>
+          <p class="cta-banner__body">Let's discuss your commercial electrical needs. Free estimates available.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a href="contact.html" class="btn btn--yellow">Get a Free Quote</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo" aria-label="Alliance Power Solutions — Home">
+          <span class="logo-mark">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <polygon points="18,2 8,18 16,18 14,30 24,14 16,14" fill="#F5C000" stroke="none"/>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <span class="logo-text--main">Alliance</span>
+            <span class="logo-text--sub">Power Solutions</span>
+          </span>
+        </a>
+        <p class="footer__tagline">Powering Tampa Bay with Experience<br>and Excellence since 2005.</p>
+        <p class="footer__license">Florida License: EC13004583</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Services</h3>
+          <ul role="list">
+            <li><a href="services.html#commercial">Commercial Contracting</a></li>
+            <li><a href="services.html#design">Design &amp; Installation</a></li>
+            <li><a href="services.html#emergency">Emergency Services</a></li>
+            <li><a href="services.html#generator">Generator &amp; UPS</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Company</h3>
+          <ul role="list">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Contact</h3>
+          <ul role="list">
+            <li><a href="contact.html">Get a Quote</a></li>
+            <li><a href="mailto:hr@apsi.com">hr@apsi.com</a></li>
+            <li><a href="careers.html">Join Our Team</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span class="year-placeholder"></span> Alliance Power Solutions Inc. All rights reserved.</p>
+        <p>Tampa Bay, Florida · Commercial Electrical Contractor</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
