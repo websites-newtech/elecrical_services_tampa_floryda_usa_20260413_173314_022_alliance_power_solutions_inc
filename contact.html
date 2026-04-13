@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Alliance Power Solutions — get a free quote for your commercial electrical project in Tampa Bay, Florida.">
+  <title>Contact &amp; Get a Quote | Alliance Power Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body x-data="{ mobileOpen: false, submitted: false, submitting: false }">
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" aria-label="Alliance Power Solutions — Home">
+        <span class="logo-mark">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <polygon points="18,2 8,18 16,18 14,30 24,14 16,14" fill="#F5C000" stroke="none"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-text--main">Alliance</span>
+          <span class="logo-text--sub">Power Solutions</span>
+        </span>
+      </a>
+      <nav class="navbar__nav" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__links" role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="careers.html" class="nav-link">Careers</a></li>
+          <li><a href="resources.html" class="nav-link">Resources</a></li>
+          <li><a href="contact.html" class="nav-link nav-link--cta nav-link--active" aria-current="page">Get a Quote</a></li>
+        </ul>
+      </nav>
+      <button class="navbar__hamburger" @click="mobileOpen = !mobileOpen" :aria-expanded="mobileOpen.toString()" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+      </button>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" :class="{ 'mobile-menu--open': mobileOpen }" role="navigation" aria-label="Mobile navigation">
+      <ul class="mobile-menu__links" role="list">
+        <li><a href="index.html" class="mobile-link" @click="mobileOpen = false">Home</a></li>
+        <li><a href="services.html" class="mobile-link" @click="mobileOpen = false">Services</a></li>
+        <li><a href="about.html" class="mobile-link" @click="mobileOpen = false">About</a></li>
+        <li><a href="projects.html" class="mobile-link" @click="mobileOpen = false">Projects</a></li>
+        <li><a href="careers.html" class="mobile-link" @click="mobileOpen = false">Careers</a></li>
+        <li><a href="resources.html" class="mobile-link" @click="mobileOpen = false">Resources</a></li>
+        <li><a href="contact.html" class="mobile-link mobile-link--cta" @click="mobileOpen = false" aria-current="page">Get a Quote</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero page-hero--short" aria-label="Contact page header">
+      <div class="page-hero__bg">
+        <img src="assets/images/hero_003.jpg" alt="Alliance Power Solutions commercial electrical services" width="1905" height="300" loading="eager">
+        <div class="page-hero__overlay" aria-hidden="true"></div>
+      </div>
+      <div class="container page-hero__content">
+        <p class="page-hero__eyebrow" data-animate-hero="eyebrow">Let's Work Together</p>
+        <h1 class="page-hero__title" data-animate-hero="headline">Get a Free Quote</h1>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+
+        <!-- FORM -->
+        <div class="contact-form-wrap" data-animate>
+          <h2 id="contact-heading" class="contact-form-wrap__title">Tell Us About<br>Your Project</h2>
+          <p class="contact-form-wrap__subtitle">Fill out the form below and our team will reach out within 1 business day.</p>
+
+          <div x-show="!submitted">
+            <form
+              class="contact-form"
+              name="quote-request"
+              @submit.prevent="
+                submitting = true;
+                setTimeout(() => { submitting = false; submitted = true; }, 1200);
+              "
+              novalidate
+            >
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first-name">First Name <span class="required" aria-label="required">*</span></label>
+                  <input
+                    type="text"
+                    id="first-name"
+                    name="first-name"
+                    autocomplete="given-name"
+                    placeholder="John"
+                    required
+                    aria-required="true"
+                    minlength="2"
+                  >
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last Name <span class="required" aria-label="required">*</span></label>
+                  <input
+                    type="text"
+                    id="last-name"
+                    name="last-name"
+                    autocomplete="family-name"
+                    placeholder="Smith"
+                    required
+                    aria-required="true"
+                  >
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="company">Company Name</label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  autocomplete="organization"
+                  placeholder="Your Company Inc."
+                >
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email Address <span class="required" aria-label="required">*</span></label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="john@company.com"
+                    required
+                    aria-required="true"
+                  >
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    autocomplete="tel"
+                    placeholder="(813) 000-0000"
+                  >
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="service-type">Service Type <span class="required" aria-label="required">*</span></label>
+                <select id="service-type" name="service-type" required aria-required="true">
+                  <option value="" disabled selected>Select a service...</option>
+                  <option value="commercial-contracting">Commercial Electrical Contracting</option>
+                  <option value="tenant-improvement">Tenant Improvement / Build-Out</option>
+                  <option value="new-construction">New Construction</option>
+                  <option value="design-installation">Design &amp; Installation</option>
+                  <option value="generator-ups">Generator / UPS Installation</option>
+                  <option value="emergency-maintenance">Emergency &amp; Maintenance</option>
+                  <option value="security-systems">Security / Fire Alarm Systems</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="project-location">Project Location</label>
+                <input
+                  type="text"
+                  id="project-location"
+                  name="project-location"
+                  placeholder="City, FL"
+                  autocomplete="address-level2"
+                >
+              </div>
+
+              <div class="form-group">
+                <label for="message">Project Description <span class="required" aria-label="required">*</span></label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Please describe your project, timeline, and any specific requirements..."
+                  required
+                  aria-required="true"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn--primary btn--full"
+                :disabled="submitting"
+                :class="{ 'btn--loading': submitting }"
+              >
+                <span x-show="!submitting">Send Quote Request</span>
+                <span x-show="submitting" aria-live="polite">
+                  <svg class="spinner" width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" stroke-dasharray="31.416" stroke-dashoffset="15"/></svg>
+                  Sending...
+                </span>
+              </button>
+            </form>
+          </div>
+
+          <!-- SUCCESS STATE -->
+          <div x-show="submitted" class="form-success" role="alert" aria-live="polite">
+            <div class="form-success__icon" aria-hidden="true">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Message Sent!</h3>
+            <p>Thank you for reaching out. A member of our team will contact you within 1 business day.</p>
+            <a href="index.html" class="btn btn--outline">Back to Home</a>
+          </div>
+        </div>
+
+        <!-- CONTACT INFO SIDEBAR -->
+        <aside class="contact-info" data-animate aria-label="Contact information">
+          <div class="contact-info__card">
+            <h3 class="contact-info__heading">Contact Information</h3>
+
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <p class="contact-info__label">General Inquiries</p>
+                <a href="mailto:hr@apsi.com" class="contact-info__value">hr@apsi.com</a>
+              </div>
+            </div>
+
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <p class="contact-info__label">Service Area</p>
+                <p class="contact-info__value">Tampa Bay, Florida</p>
+              </div>
+            </div>
+
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <p class="contact-info__label">Florida License</p>
+                <p class="contact-info__value">EC13004583</p>
+              </div>
+            </div>
+
+            <div class="contact-info__item">
+              <div class="contact-info__icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <p class="contact-info__label">Emergency Service</p>
+                <p class="contact-info__value">24/7 Available</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-info__card contact-info__card--dark">
+            <h3 class="contact-info__heading">Why Choose Alliance?</h3>
+            <ul class="contact-checklist" role="list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Licensed &amp; Insured
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                20+ Years Experience
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                5,000+ Projects Completed
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Superior Safety Rating (EMR 0.69)
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                IEC &amp; NFPA Member
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="#F5C000" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                Free Project Consultation
+              </li>
+            </ul>
+          </div>
+
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo" aria-label="Alliance Power Solutions — Home">
+          <span class="logo-mark">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <polygon points="18,2 8,18 16,18 14,30 24,14 16,14" fill="#F5C000" stroke="none"/>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <span class="logo-text--main">Alliance</span>
+            <span class="logo-text--sub">Power Solutions</span>
+          </span>
+        </a>
+        <p class="footer__tagline">Powering Tampa Bay with Experience<br>and Excellence since 2005.</p>
+        <p class="footer__license">Florida License: EC13004583</p>
+      </div>
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Services</h3>
+          <ul role="list">
+            <li><a href="services.html#commercial">Commercial Contracting</a></li>
+            <li><a href="services.html#design">Design &amp; Installation</a></li>
+            <li><a href="services.html#emergency">Emergency Services</a></li>
+            <li><a href="services.html#generator">Generator &amp; UPS</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Company</h3>
+          <ul role="list">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Contact</h3>
+          <ul role="list">
+            <li><a href="contact.html">Get a Quote</a></li>
+            <li><a href="mailto:hr@apsi.com">hr@apsi.com</a></li>
+            <li><a href="careers.html">Join Our Team</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span class="year-placeholder"></span> Alliance Power Solutions Inc. All rights reserved.</p>
+        <p>Tampa Bay, Florida · Commercial Electrical Contractor</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

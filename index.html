@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Alliance Power Solutions — Tampa Bay's leading commercial electrical contractor. Powering businesses with experience and excellence since 2005. Florida License EC13004583.">
+  <meta property="og:title" content="Alliance Power Solutions | Commercial Electrical Contractor">
+  <meta property="og:description" content="Tampa Bay's leading commercial electrical contractor since 2005. Tenant improvements, new construction, generator installations, and 24/7 emergency services.">
+  <meta property="og:type" content="website">
+  <title>Alliance Power Solutions | Commercial Electrical Contractor | Tampa Bay</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+</head>
+<body x-data="{ mobileOpen: false }">
+
+  <!-- Skip to main content -->
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- NAVBAR -->
+  <header class="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo" aria-label="Alliance Power Solutions — Home">
+        <span class="logo-mark">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <polygon points="18,2 8,18 16,18 14,30 24,14 16,14" fill="#F5C000" stroke="none"/>
+          </svg>
+        </span>
+        <span class="logo-text">
+          <span class="logo-text--main">Alliance</span>
+          <span class="logo-text--sub">Power Solutions</span>
+        </span>
+      </a>
+
+      <nav class="navbar__nav" role="navigation" aria-label="Main navigation">
+        <ul class="navbar__links" role="list">
+          <li><a href="index.html" class="nav-link" aria-current="page">Home</a></li>
+          <li><a href="services.html" class="nav-link">Services</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="careers.html" class="nav-link">Careers</a></li>
+          <li><a href="resources.html" class="nav-link">Resources</a></li>
+          <li><a href="contact.html" class="nav-link nav-link--cta">Get a Quote</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="navbar__hamburger"
+        @click="mobileOpen = !mobileOpen"
+        :aria-expanded="mobileOpen.toString()"
+        aria-controls="mobile-menu"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+        <span class="hamburger-line" :class="{ 'open': mobileOpen }"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div
+      id="mobile-menu"
+      class="mobile-menu"
+      :class="{ 'mobile-menu--open': mobileOpen }"
+      role="navigation"
+      aria-label="Mobile navigation"
+    >
+      <ul class="mobile-menu__links" role="list">
+        <li><a href="index.html" class="mobile-link" @click="mobileOpen = false" aria-current="page">Home</a></li>
+        <li><a href="services.html" class="mobile-link" @click="mobileOpen = false">Services</a></li>
+        <li><a href="about.html" class="mobile-link" @click="mobileOpen = false">About</a></li>
+        <li><a href="projects.html" class="mobile-link" @click="mobileOpen = false">Projects</a></li>
+        <li><a href="careers.html" class="mobile-link" @click="mobileOpen = false">Careers</a></li>
+        <li><a href="resources.html" class="mobile-link" @click="mobileOpen = false">Resources</a></li>
+        <li><a href="contact.html" class="mobile-link mobile-link--cta" @click="mobileOpen = false">Get a Quote</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO SECTION -->
+    <section class="hero" aria-label="Hero">
+      <div class="hero__bg-image">
+        <img src="assets/images/hero_001.jpeg" alt="Commercial electrical work in progress" width="1905" height="607" loading="eager">
+        <div class="hero__overlay" aria-hidden="true"></div>
+      </div>
+      <div class="container hero__content">
+        <p class="hero__eyebrow" data-animate-hero="eyebrow">Commercial Electrical Contractor · Tampa Bay, FL</p>
+        <h1 class="hero__headline" data-animate-hero="headline">
+          Powering Tampa Bay<br>
+          <span class="headline--accent">with Excellence</span><br>
+          since <span class="headline--year">2005</span>
+        </h1>
+        <p class="hero__body" data-animate-hero="body">
+          Florida's trusted commercial electrical contractor — tenant improvements, new construction, generators, and 24/7 emergency service.
+        </p>
+        <div class="hero__actions" data-animate-hero="cta">
+          <a href="contact.html" class="btn btn--primary">Get a Free Quote</a>
+          <a href="services.html" class="btn btn--ghost">Our Services</a>
+        </div>
+        <div class="hero__license" data-animate-hero="license">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Florida License: EC13004583</span>
+        </div>
+      </div>
+      <div class="hero__scroll-indicator" aria-hidden="true">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- STATS STRIP -->
+    <section class="stats-strip" aria-label="Company statistics">
+      <div class="container stats-strip__grid">
+        <div class="stat-item" data-animate>
+          <span class="stat-item__number">5,000<span class="stat-accent">+</span></span>
+          <span class="stat-item__label">Projects Completed</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item" data-animate>
+          <span class="stat-item__number">20<span class="stat-accent">+</span></span>
+          <span class="stat-item__label">Years in Business</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item" data-animate>
+          <span class="stat-item__number">100<span class="stat-accent">+</span></span>
+          <span class="stat-item__label">Team Members</span>
+        </div>
+        <div class="stat-divider" aria-hidden="true"></div>
+        <div class="stat-item" data-animate>
+          <span class="stat-item__number">0.69</span>
+          <span class="stat-item__label">EMR Safety Rating</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CAPABILITIES SECTION -->
+    <section class="capabilities section" aria-labelledby="capabilities-heading">
+      <div class="container">
+        <div class="section-header" data-animate>
+          <span class="section-eyebrow">What We Do</span>
+          <h2 class="section-title" id="capabilities-heading">Commercial Electrical<br>Capabilities</h2>
+        </div>
+
+        <div class="capabilities__grid">
+
+          <article class="capability-card" data-animate>
+            <div class="capability-card__image">
+              <img src="assets/images/image_001.jpeg" alt="Commercial electrical contracting work on a building" width="300" height="227" loading="lazy">
+              <div class="capability-card__image-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="capability-card__body">
+              <span class="capability-card__number" aria-hidden="true">01</span>
+              <h3 class="capability-card__title">Commercial Electrical Contracting</h3>
+              <ul class="capability-card__list" role="list">
+                <li>Tenant improvement &amp; build-outs</li>
+                <li>New construction</li>
+                <li>Generator &amp; UPS installation</li>
+                <li>Specialty, mission-critical systems</li>
+              </ul>
+              <a href="services.html#commercial" class="capability-card__link">
+                Learn more
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="capability-card" data-animate>
+            <div class="capability-card__image">
+              <img src="assets/images/image_002.jpg" alt="Electrical systems design and installation" width="300" height="227" loading="lazy">
+              <div class="capability-card__image-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="capability-card__body">
+              <span class="capability-card__number" aria-hidden="true">02</span>
+              <h3 class="capability-card__title">Electrical Systems: Design &amp; Installation</h3>
+              <ul class="capability-card__list" role="list">
+                <li>Fiber and network cabling</li>
+                <li>Fire alarms &amp; medical call systems</li>
+                <li>Security cameras &amp; card-access panels</li>
+                <li>Wireless, voice, data &amp; video</li>
+              </ul>
+              <a href="services.html#design" class="capability-card__link">
+                Learn more
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="capability-card" data-animate>
+            <div class="capability-card__image">
+              <img src="assets/images/image_003.jpg" alt="Emergency electrical maintenance services" width="300" height="227" loading="lazy">
+              <div class="capability-card__image-overlay" aria-hidden="true"></div>
+            </div>
+            <div class="capability-card__body">
+              <span class="capability-card__number" aria-hidden="true">03</span>
+              <h3 class="capability-card__title">Emergency &amp; Maintenance Services</h3>
+              <ul class="capability-card__list" role="list">
+                <li>24/7 emergency monitoring</li>
+                <li>Preventive maintenance contracts</li>
+                <li>Large commercial facility coverage</li>
+                <li>Rapid-response service teams</li>
+              </ul>
+              <a href="services.html#emergency" class="capability-card__link">
+                Learn more
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT STRIP -->
+    <section class="about-strip section" aria-labelledby="about-heading">
+      <div class="container about-strip__inner">
+        <div class="about-strip__text" data-animate>
+          <span class="section-eyebrow">About Alliance</span>
+          <h2 class="section-title" id="about-heading">Tampa Bay's Trusted<br>Electrical Partner</h2>
+          <p class="about-strip__body">
+            Alliance Power Solutions is Tampa Bay's leading commercial electrical contractor, specializing in tenant improvement and build-outs, specialty communications, safety and security systems, generator and uninterruptible power supply (UPS) installations, as well as new construction.
+          </p>
+          <p class="about-strip__body">
+            Every year, we provide high-quality electrical installations and maintenance services for hundreds of commercial buildings throughout the Tampa Bay area. We have completed more than five thousand projects for general contractors, property managers, and building owners throughout our thriving community.
+          </p>
+          <div class="about-strip__values">
+            <span class="value-badge">Integrity</span>
+            <span class="value-badge">Excellence</span>
+            <span class="value-badge">Teamwork</span>
+            <span class="value-badge">Safety</span>
+          </div>
+          <a href="about.html" class="btn btn--primary" style="margin-top: var(--space-5);">Our Full Story</a>
+        </div>
+        <div class="about-strip__image" data-animate>
+          <img src="assets/images/hero_002.jpg" alt="Alliance Power Solutions team working on commercial electrical project" width="600" height="500" loading="lazy">
+          <div class="about-strip__image-badge" aria-hidden="true">
+            <span class="badge-number">2005</span>
+            <span class="badge-label">Est.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-us section section--dark" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header section-header--centered" data-animate>
+          <span class="section-eyebrow section-eyebrow--light">Why Alliance</span>
+          <h2 class="section-title section-title--light" id="why-heading">Built on a Foundation<br>of Trust</h2>
+        </div>
+
+        <div class="why-us__grid">
+
+          <div class="why-card" data-animate>
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="why-card__title">Licensed &amp; Certified</h3>
+            <p class="why-card__body">Florida Licensed (EC13004583). 85% of our owners are journeyman-licensed with former field experience — we know the work because we've done it.</p>
+          </div>
+
+          <div class="why-card" data-animate>
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M13 10V3L4 14h7v7l9-11h-7z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="why-card__title">Safety-First Culture</h3>
+            <p class="why-card__body">Superior Workers Compensation Experience Modification Rating of 0.69 — far below the industry average. Your project is in safe hands.</p>
+          </div>
+
+          <div class="why-card" data-animate>
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="why-card__title">100+ Team Members</h3>
+            <p class="why-card__body">A family-owned, operationally excellent company with 100+ skilled professionals. Many team members have been with us since day one in 2005.</p>
+          </div>
+
+          <div class="why-card" data-animate>
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="why-card__title">24/7 Emergency Service</h3>
+            <p class="why-card__body">Electrical emergencies don't follow business hours. Our teams are available around the clock to keep your commercial facility operational.</p>
+          </div>
+
+          <div class="why-card" data-animate>
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="why-card__title">IEC &amp; NFPA Member</h3>
+            <p class="why-card__body">Proud member of the Independent Electrical Contractors Association and the National Fire Protection Association — held to the highest industry standards.</p>
+          </div>
+
+          <div class="why-card" data-animate>
+            <div class="why-card__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" stroke="#F5C000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="why-card__title">Commercial Specialists</h3>
+            <p class="why-card__body">We focus exclusively on commercial projects — from small tenant improvements to large mission-critical installations. This is all we do, and we do it better than anyone.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner" aria-labelledby="cta-heading">
+      <div class="container cta-banner__inner" data-animate>
+        <div class="cta-banner__text">
+          <h2 class="cta-banner__title" id="cta-heading">Ready to Power Your<br>Next Project?</h2>
+          <p class="cta-banner__body">Contact Tampa Bay's most trusted commercial electrical contractor today.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a href="contact.html" class="btn btn--yellow">Get a Free Quote</a>
+          <a href="mailto:hr@apsi.com" class="btn btn--ghost-light">Send Us an Email</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="footer__logo" aria-label="Alliance Power Solutions — Home">
+          <span class="logo-mark">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <polygon points="18,2 8,18 16,18 14,30 24,14 16,14" fill="#F5C000" stroke="none"/>
+            </svg>
+          </span>
+          <span class="logo-text">
+            <span class="logo-text--main">Alliance</span>
+            <span class="logo-text--sub">Power Solutions</span>
+          </span>
+        </a>
+        <p class="footer__tagline">Powering Tampa Bay with Experience<br>and Excellence since 2005.</p>
+        <p class="footer__license">Florida License: EC13004583</p>
+      </div>
+
+      <nav class="footer__nav" aria-label="Footer navigation">
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Services</h3>
+          <ul role="list">
+            <li><a href="services.html#commercial">Commercial Contracting</a></li>
+            <li><a href="services.html#design">Design &amp; Installation</a></li>
+            <li><a href="services.html#emergency">Emergency Services</a></li>
+            <li><a href="services.html#generator">Generator &amp; UPS</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Company</h3>
+          <ul role="list">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </div>
+        <div class="footer__nav-col">
+          <h3 class="footer__nav-heading">Contact</h3>
+          <ul role="list">
+            <li><a href="contact.html">Get a Quote</a></li>
+            <li><a href="mailto:hr@apsi.com">hr@apsi.com</a></li>
+            <li><a href="careers.html">Join Our Team</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>&copy; <span id="year"></span> Alliance Power Solutions Inc. All rights reserved.</p>
+        <p>Tampa Bay, Florida · Commercial Electrical Contractor</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/alpinejs@3.14.1/dist/cdn.min.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
